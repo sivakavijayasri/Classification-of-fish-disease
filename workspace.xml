@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="ad158042-f163-405e-81b8-80fde5bfbd27" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ProjectId" id="2NaGA0nwWZyql0ubS96YB1yt1El" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+  </component>
+  <component name="ServiceViewManager">
+    <option name="viewStates">
+      <list>
+        <serviceView>
+          <treeState>
+            <expand />
+            <select />
+          </treeState>
+        </serviceView>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ad158042-f163-405e-81b8-80fde5bfbd27" name="Default Changelist" comment="" />
+      <created>1679894632192</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1679894632192</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="516" y="212" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1680712195377">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="516" y="212" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1536.816@0.0.1536.816" timestamp="1680712195377" />
+    <state x="470" y="234" key="com.intellij.ide.util.TipDialog" timestamp="1679894645436">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="470" y="234" key="com.intellij.ide.util.TipDialog/0.0.1536.816@0.0.1536.816" timestamp="1679894645436" />
+    <state x="462" y="6" width="611" height="804" key="find.popup" timestamp="1680710780706">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="462" y="6" width="611" height="804" key="find.popup/0.0.1536.816@0.0.1536.816" timestamp="1680710780706" />
+  </component>
+</project>
